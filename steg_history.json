@@ -1,0 +1,42 @@
+[
+  {
+    "type": "encode",
+    "input": "ff.jpg",
+    "input_path": "C:/Users/HP/Downloads/ff.jpg",
+    "output": "encoded_ff_20260213_070510.png",
+    "output_path": "C:/Users/HP/Downloads\\encoded_ff_20260213_070510.png",
+    "timestamp": "2026-02-13 07:05:11"
+  },
+  {
+    "type": "decode",
+    "input": "encoded_ff_20260213_070510.png",
+    "input_path": "C:/Users/HP/Downloads/encoded_ff_20260213_070510.png",
+    "output": null,
+    "output_path": null,
+    "timestamp": "2026-02-13 07:05:35"
+  },
+  {
+    "type": "encode",
+    "input": "fishiee.jpg",
+    "input_path": "C:/Users/HP/Downloads/fishiee.jpg",
+    "output": "encoded_fishiee_20260213_071030.png",
+    "output_path": "C:/Users/HP/Downloads\\encoded_fishiee_20260213_071030.png",
+    "timestamp": "2026-02-13 07:10:30"
+  },
+  {
+    "type": "decode",
+    "input": "encoded_fishiee_20260213_071030.png",
+    "input_path": "C:/Users/HP/Downloads/encoded_fishiee_20260213_071030.png",
+    "output": null,
+    "output_path": null,
+    "timestamp": "2026-02-13 07:12:06"
+  },
+  {
+    "type": "decode",
+    "input": "encoded_fishiee_20260213_071030.png",
+    "input_path": "C:/Users/HP/Downloads/encoded_fishiee_20260213_071030.png",
+    "output": null,
+    "output_path": null,
+    "timestamp": "2026-02-13 07:28:11"
+  }
+]
